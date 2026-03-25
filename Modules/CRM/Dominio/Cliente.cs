@@ -1,0 +1,15 @@
+namespace SupermercadoCRUD.Modules.CRM.Dominio
+{
+    public class Cliente
+    {
+        public int Id_Cliente { get; set; }
+        public string Nombre { get; set; } = string.Empty;
+        public string Documento { get; set; } = string.Empty;
+        public string? Telefono { get; set; }
+        public string? Direccion { get; set; }
+        public string? Correo { get; set; }
+        public DateTime Fecha_Registro { get; set; }
+        public bool Estado { get; set; }
+    }
+}
+
